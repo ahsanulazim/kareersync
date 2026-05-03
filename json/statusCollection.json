@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Total Applications",
+    "value": 42,
+    "icon": "/assets/plane.svg",
+    "highlight": 10
+  },
+  {
+    "id": 2,
+    "title": "Interview Scheduled",
+    "value": 15,
+    "icon": "/assets/calender.svg",
+    "highlight": "Next: Tomorrow 10 am"
+  },
+  {
+    "id": 3,
+    "title": "Job Offers",
+    "value": 8,
+    "icon": "/assets/badge.svg",
+    "highlight": "2 Active Offers"
+  },
+  {
+    "id": 4,
+    "title": "Sent Proposals",
+    "value": 19,
+    "icon": "/assets/document.svg",
+    "highlight": "5 Pending Proposals"
+  }
+]
